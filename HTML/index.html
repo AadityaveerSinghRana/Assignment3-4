@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess.com - Play Chess Online</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-top">
+      <a href="#hero" class="logo">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="Chess logo">
+          <rect width="64" height="64" rx="12" fill="#769656"/>
+          <circle cx="32" cy="18" r="7" fill="#ffffff"/>
+          <path d="M25 27 H39 L43 44 H21 Z" fill="#ffffff"/>
+          <rect x="18" y="46" width="28" height="6" rx="3" fill="#ffffff"/>
+        </svg>
+        <span>Chess.com</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#hero">Home</a>
+        <a href="#signup">Sign Up</a>
+        <a href="#features">Features</a>
+        <a href="#video">Video</a>
+        <a href="#footer">About</a>
+      </nav>
+    </div>
+    <div class="nav-buttons">
+      <button id="themeBtn" class="btn-theme" type="button">Dark Mode</button>
+      <button id="loginBtn" class="btn-login" type="button">Log In</button>
+      <button id="signupBtn" class="btn-signup" type="button">Sign Up</button>
+    </div>
+  </header>
+
+  <div class="page-wrapper">
+    <main class="container">
+      <section id="hero" class="hero-section">
+        <div class="hero-text">
+          <h1>Play Chess Online on the #1 Site!</h1>
+          <p>Join millions of chess players around the world. Play live games, solve daily puzzles, and improve your skills.</p>
+          <div class="hero-buttons">
+            <button id="playNowBtn" class="btn-green" type="button">Play Now</button>
+            <button id="playBotsBtn" class="btn-gray" type="button">Play Bots</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="../media/Screenshot 2026-12-03 at 11.49.55 AM.png" alt="A chess game in progress on a chessboard">
+        </div>
+      </section>
+
+      <section id="signup" class="cta-section">
+        <div class="cta-content">
+          <h2>Create Your Free Chess.com Account</h2>
+          <p>Track your match history, save your rating, and solve puzzles every day.</p>
+        </div>
+        <div class="cta-actions">
+          <button id="ctaSignupBtn" class="btn-green" type="button">Sign Up Free</button>
+          <button id="ctaGuestBtn" class="btn-outline" type="button">Play as Guest</button>
+        </div>
+      </section>
+
+      <section id="features" class="features-section">
+        <h2 class="section-title">Explore Chess.com Features</h2>
+        <div class="features-row">
+          <article class="card">
+            <div>
+              <h3>Play Online</h3>
+              <p>Play Bullet, Blitz, Rapid, or Daily chess with players at your skill level.</p>
+            </div>
+            <button class="btn-card" data-feature="Play Online" type="button">Start Playing</button>
+          </article>
+          <article class="card">
+            <div>
+              <h3>Puzzles</h3>
+              <p>Train your tactics with thousands of chess puzzles suited to your rating.</p>
+            </div>
+            <button class="btn-card" data-feature="Puzzles" type="button">Solve Puzzles</button>
+          </article>
+          <article class="card">
+            <div>
+              <h3>Lessons</h3>
+              <p>Learn openings, strategy, and checkmate patterns step by step.</p>
+            </div>
+            <button class="btn-card" data-feature="Lessons" type="button">View Lessons</button>
+          </article>
+          <article class="card">
+            <div>
+              <h3>Tournaments</h3>
+              <p>Join daily online tournaments and compete for trophies on the leaderboard.</p>
+            </div>
+            <button class="btn-card" data-feature="Tournaments" type="button">Join Arena</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="video" class="video-section">
+        <h2>Watch &amp; Learn Chess</h2>
+        <p>Check out this chess match.</p>
+        <div class="video-box">
+          <iframe src="https://www.youtube.com/embed/lNqnn2tTLLg" title="Chess lesson video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-links">
+        <a href="#hero">Help</a>
+        <a href="#features">Chess Terms</a>
+        <a href="#signup">Fair Play</a>
+        <a href="#footer">Privacy Policy</a>
+        <a href="#footer">User Agreement</a>
+      </div>
+      <div class="social-links">
+        <a href="#footer">YouTube</a>
+        <a href="#footer">Twitter</a>
+        <a href="#footer">Instagram</a>
+        <a href="#footer">Discord</a>
+      </div>
+      <p class="copyright">&copy; 2026 Aadityaveer's Chess.com. All Rights Reserved</p>
+    </footer>
+  </div>
+
+  <div id="popupBox" class="popup-overlay" aria-hidden="true">
+    <section class="popup-content" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+      <h2 id="popupTitle">Welcome to Chess.com</h2>
+      <p id="popupDesc">Enter your username below to continue:</p>
+      <input type="text" id="userInput" placeholder="Enter your username" aria-label="Username">
+      <div class="popup-buttons">
+        <button id="confirmBtn" class="btn-green" type="button">Continue</button>
+        <button id="closeBtn" class="btn-gray" type="button">Close</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="../JavaScript/script.js" defer></script>
+</body>
+</html>
